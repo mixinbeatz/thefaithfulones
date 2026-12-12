@@ -87,10 +87,15 @@ footer{background:#101A36;color:#FBF5EC;text-align:center;padding:28px 0;font-fa
   <p class="sub">Most bulletins are paid for by local advertisers. Count the paid ads in yours.</p>
   <div class="card">
     <div class="grid">
-      <label>Paid ads in your bulletin<div class="in"><input id="ads" inputmode="numeric" placeholder="0"></div></label>
-      <label>Average price of one ad, per year<div class="in"><span>$</span><input id="adp" inputmode="decimal" placeholder="0"></div></label>
+      <label>Small ads in your bulletin<div class="in"><input class="adn" inputmode="numeric" placeholder="how many"></div></label>
+      <label>Price of one small ad, per year<div class="in"><span>$</span><input class="adp" inputmode="decimal" placeholder="0"></div></label>
+      <label>Medium ads in your bulletin<div class="in"><input class="adn" inputmode="numeric" placeholder="how many"></div></label>
+      <label>Price of one medium ad, per year<div class="in"><span>$</span><input class="adp" inputmode="decimal" placeholder="0"></div></label>
+      <label>Large ads in your bulletin<div class="in"><input class="adn" inputmode="numeric" placeholder="how many"></div></label>
+      <label>Price of one large ad, per year<div class="in"><span>$</span><input class="adp" inputmode="decimal" placeholder="0"></div></label>
     </div>
     <div class="tot"><span>Paid by businesses each year</span><b id="t-ads">$0</b></div>
+    <p class="note"><b>Not sure of the prices?</b> Bulletin publishers will send an advertising rate card if you ask. Prices usually depend on the size of the ad, and one price often covers several parishes&rsquo; bulletins at once, so treat this as a rough total.</p>
     <p class="note">This is money local businesses already set aside to reach your parishioners, and it doesn't always come back to the parish. If your parish publishes its own bulletin, the printing and staff time above are what it costs you.</p>
   </div>
 </section>
@@ -156,7 +161,7 @@ const n=v=>{const x=parseFloat(String(v).replace(/[^0-9.]/g,''));return isNaN(x)
 const money=x=>'$'+Math.round(x).toLocaleString('en-US');
 function calc(){
   const spend=$$('[data-sp]').reduce((a,i)=>a+n(i.value),0)+n($('#hrs').value)*n($('#rate').value)*52;
-  const ads=n($('#ads').value)*n($('#adp').value);
+  const an=$$('.adn'),ap=$$('.adp');const ads=an.reduce((t,i,k)=>t+n(i.value)*n(ap[k].value),0);
   $('#t-spend').textContent=$('#s-spend').textContent=money(spend);
   $('#t-ads').textContent=$('#s-ads').textContent=money(ads);
 }
