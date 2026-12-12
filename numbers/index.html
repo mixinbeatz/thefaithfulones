@@ -46,7 +46,8 @@ label{display:flex;flex-direction:column;gap:6px;font-size:16px;color:#2E3550}
 .app{background:linear-gradient(135deg,#F7E3C4,#F3D2A6);border-radius:24px;padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:1.1fr 1fr;gap:28px}
 @media(max-width:800px){.app{grid-template-columns:1fr}}
 .app ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:8px}
-.app .math{background:#FBF5EC;border-radius:16px;padding:22px;font-size:17px}
+@media(max-width:800px){#pros{grid-template-columns:1fr !important}}
+.app .math{align-self:start;background:#FBF5EC;border-radius:16px;padding:22px;font-size:17px}
 .math .row{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed #E3CFAE}
 .math .row:last-child{border:0}
 .fine{padding:40px 0 64px;font-size:15px;color:#5A5F72}
@@ -90,7 +91,7 @@ footer{background:#101A36;color:#FBF5EC;text-align:center;padding:28px 0;font-fa
       <label>Average price of one ad, per year<div class="in"><span>$</span><input id="adp" inputmode="decimal" placeholder="0"></div></label>
     </div>
     <div class="tot"><span>Paid by businesses each year</span><b id="t-ads">$0</b></div>
-    <p class="note">Many parishes receive none of this money, because the bulletin publisher keeps it. If your parish publishes its own bulletin, you already keep it, and printing and staff time above are what it costs you.</p>
+    <p class="note">This is money local businesses already set aside to reach your parishioners, and it doesn't always come back to the parish. If your parish publishes its own bulletin, the printing and staff time above are what it costs you.</p>
   </div>
 </section>
 
@@ -108,23 +109,38 @@ footer{background:#101A36;color:#FBF5EC;text-align:center;padding:28px 0;font-fa
   <div class="app">
     <div>
       <div class="eyebrow" style="color:#8A3D0F">WITH THE APP</div>
-      <h2 style="margin-top:8px">The advertising money can come home.</h2>
+      <h2 style="margin-top:8px">Same advertising. Your parish keeps most of it.</h2>
+      <p style="margin:10px 0 0">The app is a way for local businesses to reach your parishioners, just like the bulletin. The difference is who keeps the money.</p>
       <ul>
-        <li>Local businesses list in your parish app, and <b>your parish keeps 70%</b> of what they pay.</li>
-        <li>Your parishioners can bring in advertisers, like any parish fundraiser, with no sales job for your staff.</li>
+        <li><b>Your parish keeps 70%</b> of what advertisers pay, sent each month by ACH to the account you choose.</li>
+        <li>Every listing and every dollar is visible in your parish's own portal.</li>
+        <li>Parishioners can bring in advertisers, like any parish fundraiser, with no sales job for your staff.</li>
         <li>The <b>Week at a Glance</b> is one sheet, printed on both sides and customized for your parish. It can stand in for the printed bulletin.</li>
-        <li>Website, calendar and announcements are all run from one portal by your staff.</li>
-        <li>Every listing and every dollar is visible in your parish's own portal, so you can count the advertisers and add it up yourself.</li>
       </ul>
     </div>
     <div class="math">
-      <div style="font-family:'Cinzel',serif;font-size:13px;letter-spacing:2.5px;color:#2E4A7A;margin-bottom:6px">HOW THE LICENSE IS CREDITED</div>
-      <div class="row"><span>One Premium listing, per month</span><b>$100</b></div>
-      <div class="row"><span>Your parish's 70% share</span><b>$70</b></div>
-      <div class="row"><span>Two Premium listings</span><b>$140</b></div>
-      <div class="row"><span>App license, per month</span><b>&minus;$100</b></div>
-      <div class="row"><span>Sent to your parish by ACH</span><b>$40</b></div>
-      <p class="note" style="margin-top:10px">Your share is credited against the license first. Anything left over is sent each month by ACH transfer to the account your parish chooses. Introductory pricing shown. This is arithmetic, not a forecast.</p>
+      <div style="font-family:'Cinzel',serif;font-size:13px;letter-spacing:2.5px;color:#2E4A7A;margin-bottom:6px">THE LICENSE</div>
+      <div style="font-family:'Cinzel',serif;font-weight:700;font-size:40px;color:#16244A;line-height:1.1">$100<span style="font-size:18px;font-weight:600"> / month</span></div>
+      <p style="margin:10px 0 0">The app, the landing page and the staff portal, set up with you.</p>
+      <p class="note" style="margin-top:12px">Two Premium advertisers at the introductory rate can cover it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="card" style="display:grid;grid-template-columns:1fr 1fr;gap:28px" id="pros">
+    <div>
+      <div class="eyebrow" style="color:#8A3D0F">PARISH PROS</div>
+      <h2 style="margin-top:8px">Neighbors hiring neighbors.</h2>
+      <p style="margin:10px 0 0">Registered parishioners can offer their skills and services to the rest of the parish for $10 a month. Landscaping, plumbing, tutoring, crafts, childcare, tech help and more.</p>
+    </div>
+    <div>
+      <ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px">
+        <li>Parishioners get the first chance to hire someone they already know from Mass.</li>
+        <li>Only approved parish family members can list, so everyone is part of the community.</li>
+        <li>People choose how to be reached: call, text or email.</li>
+        <li>It builds connection between families, not just a directory.</li>
+      </ul>
     </div>
   </div>
 </section>
