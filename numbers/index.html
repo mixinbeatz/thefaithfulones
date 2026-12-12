@@ -47,6 +47,13 @@ label{display:flex;flex-direction:column;gap:6px;font-size:16px;color:#2E3550}
 @media(max-width:800px){.app{grid-template-columns:1fr}}
 .app ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:8px}
 @media(max-width:800px){#pros{grid-template-columns:1fr !important}}
+.cmp{display:grid;grid-template-columns:140px 1fr 1fr;gap:0}
+.cmp>div{padding:14px 16px;border-bottom:1px solid #EADBC4;font-size:17px}
+.cmp>.cmp-h{font-family:'Cinzel',serif;font-size:12px;letter-spacing:2.5px;color:#5A5F72;border-bottom:2px solid #16244A;padding-top:4px}
+.cmp>.cmp-h.on{color:#B5541A}
+.cmp>.cmp-k{font-family:'Cinzel',serif;font-size:13px;letter-spacing:1.5px;color:#2E4A7A}
+.cmp>.on{background:#FFF4E4;font-weight:500}
+@media(max-width:700px){.cmp{grid-template-columns:1fr}.cmp>.cmp-h:first-child{display:none}.cmp>.cmp-k{border-bottom:0;padding-bottom:0;margin-top:10px}.cmp>.cmp-h:not(.on){display:none}.cmp>.cmp-h.on{display:none}.cmp>div:not(.cmp-k):not(.on){color:#5A5F72}.cmp>div:not(.cmp-k):not(.on)::before{content:"Bulletin: ";font-weight:600}.cmp>.on::before{content:"App: ";font-weight:700;color:#B5541A}}
 .app .math{align-self:start;background:#FBF5EC;border-radius:16px;padding:22px;font-size:17px}
 .math .row{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed #E3CFAE}
 .math .row:last-child{border:0}
@@ -128,6 +135,20 @@ footer{background:#101A36;color:#FBF5EC;text-align:center;padding:28px 0;font-fa
       <div style="font-family:'Cinzel',serif;font-weight:700;font-size:40px;color:#16244A;line-height:1.1">$100<span style="font-size:18px;font-weight:600"> / month</span></div>
       <p style="margin:10px 0 0">The app, the landing page and the staff portal, set up with you.</p>
       <p class="note" style="margin-top:12px">Two Premium advertisers at the introductory rate can cover it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>Better for advertisers, too</h2>
+  <p class="sub">A listing in the app does more than a printed ad can.</p>
+  <div class="card">
+    <div class="cmp">
+      <div class="cmp-h"></div><div class="cmp-h">PRINTED BULLETIN AD</div><div class="cmp-h on">APP LISTING</div>
+      <div class="cmp-k">Where it lives</div><div>One page, one week, then recycled</div><div class="on">In a parishioner's pocket, ready any time</div>
+      <div class="cmp-k">Taking action</div><div>Read it, then look up the number</div><div class="on">One tap to call, text, visit the website or get directions</div>
+      <div class="cmp-k">What it shows</div><div>A small block of text and a logo</div><div class="on">Description, photos, links and a special offer for parishioners</div>
+      <div class="cmp-k">Being found</div><div>Only if someone reads that page</div><div class="on">Browse by category or search by name, on the app and the website. Every listing is approved by parish staff.</div>
     </div>
   </div>
 </section>
